@@ -1,7 +1,7 @@
 import "./Navbar.css";
 import { useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Offcanvas } from "bootstrap";
+import Offcanvas from "bootstrap/js/dist/offcanvas";
 import Logo from "../Logo.png"
 
 function Navbar() {
