@@ -19,7 +19,7 @@ function Menu() {
             <p className="printedMenuNote">Click an image to view full size.</p>
             <div className="printedMenuGrid">
                 <a href={MenuCover} target="_blank" rel="noopener noreferrer">
-                    <img src={MenuCover} alt="Printed menu — cover and lunch specials" />
+                    <img src={MenuCover} alt="Printed menu — cover and special combinations" />
                 </a>
                 <a href={MenuInside} target="_blank" rel="noopener noreferrer">
                     <img src={MenuInside} alt="Printed menu — full menu details" />

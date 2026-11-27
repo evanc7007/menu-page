@@ -11,7 +11,7 @@ function Footer() {
                         <br></br>
                         <p className="footerp">Tues - Thurs: 11:00am - 9:30pm</p>
                         <br></br>
-                        <p className="footerp">Fri - Sat: 11:00am - 10:30pm</p>
+                        <p className="footerp">Fri - Sat: 11:00am - 10:00pm</p>
                         <br></br>
                         <p className="footerp">Sun: 12:00pm - 9:30pm</p>
                         <br></br>

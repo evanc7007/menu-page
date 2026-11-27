@@ -7,15 +7,14 @@ interface Props {
 }
 
 function Accordion({ children }: Props) {
-    const comboPrice = 13.39;
-    const lunchPrice = 10.59;
-    const eggRollPrice = 2.1;
-    const [smallSoup, largeSoup] = [4.25,6.25];
-    const [smPorkChicken, lgPorkChicken] = [10.75,16.99]
-    const lgBeefShrimp = 17.99;
-    const chowMein = 16.99;
-    const [smMeiFun, lgMeiFun] = [8.95, 14.99]
-    const eggFooYoung = 14.99
+    const comboPrice = 13.99;
+    const eggRollPrice = 2.2;
+    const [smallSoup, largeSoup] = [4.55, 6.75];
+    const lgPorkChicken = 17.25;
+    const lgBeefShrimp = 18.55;
+    const chowMein = 17.25;
+    const [smMeiFun, lgMeiFun] = [8.95, 15.25];
+    const eggFooYoung = 15.25;
     return (
         <>
             <h2 className="accordionTitle">{children}</h2>
@@ -115,15 +114,58 @@ function Accordion({ children }: Props) {
                     <hr></hr>
                     <Item itemId="A31" name="Chicken w. Mixed Veg" price={comboPrice}>
                     </Item>
+                    <hr></hr>
+                    <Item name="Pork Chow Mein" price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Kung Po Chicken" spicy={true} price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Tai Chien Chicken" spicy={true} price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Vegetable Delight" price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Broccoli w. Garlic Sauce" spicy={true} price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Beef w. Chinese Veg" price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Crabmeat Beef w. Mixed Veg" price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Beef w. Mixed Veg" price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Chicken w. Snow Peas" price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Chicken w. Baby Shrimp" price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Triple Delight" price={comboPrice}>
+                        Contains Shrimp, Chicken, and Pork
+                    </Item>
+                    <hr></hr>
+                    <Item name="Baby Shrimp w. Garlic Sauce" spicy={true} price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Crabmeat, Baby Shrimp w. Lobster Sauce" price={comboPrice}>
+                    </Item>
+                    <hr></hr>
+                    <Item name="Shrimp w. Mixed Veg" price={comboPrice}>
+                    </Item>
                 </CategoryDropdown>
                 <CategoryDropdown title="Chef's Specialties">
                     Served with White Rice.
                     <hr></hr>
-                    <Item itemId="H1" name="Happy Family" price={19.25}>
+                    <Item itemId="H1" name="Happy Family" price={19.99}>
                         Fresh shrimp, crawfish, chicken, roast pork, and beef, w. broccoli, baby corn, mixed vegetables in brown sauce.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H2" name="Seafood Delight" price={19.25}>
+                    <Item itemId="H2" name="Seafood Delight" price={19.99}>
                         Crawfish, jumbo shrimp, scallop, and crabmeat, w. mixed chinese vegetables in white sauce.
                     </Item>
                     <hr></hr>
@@ -131,23 +173,23 @@ function Accordion({ children }: Props) {
                         Chicken & Shrimp w. cashews.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H4" name="Triple Hunan Delight" price={18.35} spicy={true}>
+                    <Item itemId="H4" name="Triple Hunan Delight" price={18.99} spicy={true}>
                         Chicken, shrimp, beef, broccoli, with mixed vegetables including baby corn, in a hot and spicy Hunan Sauce.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H5" name="General Tso's Chicken" price={16.99} spicy={true}>
+                    <Item itemId="H5" name="General Tso's Chicken" price={17.25} spicy={true}>
                         Fried chunks of chicken in a golden spicy sauce along with steamed broccoli.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H6" name="Four Season" price={19.25}>
+                    <Item itemId="H6" name="Four Season" price={19.99}>
                         Fresh shrimp, chicken, beef, roast pork, broccoli, snow peas, baby corn, along with other vegetables in brown sauce.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H7" name="Triple Crown" price={18.35}>
+                    <Item itemId="H7" name="Triple Crown" price={18.99}>
                         Fresh shrimp, chicken, roast pork, broccoli, chinese vegetables in brown sauce.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H8" name="Beef & Scallops" price={19.95}>
+                    <Item itemId="H8" name="Beef & Scallops" price={19.99}>
                         Beef and Scallops along with broccoli and other mixed vegetables including snow peas in brown sauce.
                     </Item>
                     <hr></hr>
@@ -155,7 +197,7 @@ function Accordion({ children }: Props) {
                         Fried battered shrimp in a golden Szechuan sesame sauce along with steamed broccoli.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H10" name="Sesame Chicken" price={16.99} spicy={true}>
+                    <Item itemId="H10" name="Sesame Chicken" price={17.25} spicy={true}>
                         Fried chunks of chicken coated in a golden spicy sauce along with steamed broccoli, sprinked with roasted sesame.
                     </Item>
                     <hr></hr>
@@ -163,26 +205,26 @@ function Accordion({ children }: Props) {
                         Crawfish, shrimp, chicken, scallops, roast pork, and mixed vegetables.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H12" name="Seafood Delight in Hot Sauce" spicy={true} price={19.25}>
+                    <Item itemId="H12" name="Seafood Delight in Hot Sauce" spicy={true} price={19.99}>
                         Crawfish, jumbo shrimp, scallop, and crabmeat, w. mixed chinese vegetables in Szechuan sauce.
                     </Item>
                     <hr></hr>
                     <Item itemId="H14" name="Shrimp & Scallops w. Szechuan Sauce" price={19.99} spicy={true}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="H16" name="Chicken w. Orange Flavor" price={16.99}>
+                    <Item itemId="H16" name="Chicken w. Orange Flavor" price={17.25}>
                         Fried chunks of chicken in a golden sweet sauce with a touch of mandarin orange peel flavor along with steamed broccoli.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H17" name="Triple Delight w. Garlic Sauce" price={18.35} spicy={true}>
+                    <Item itemId="H17" name="Triple Delight w. Garlic Sauce" price={18.99} spicy={true}>
                         Chicken, shrimp, beef, with mixed vegetables in a hot and spicy garlic Sauce.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H18" name="Triple Sweet & Sour" price={17.99}>
+                    <Item itemId="H18" name="Triple Sweet & Sour" price={18.99}>
                         Sweet & Sour Chicken, Pork, and Shrimp.
                     </Item>
                     <hr></hr>
-                    <Item itemId="H19" name="Mongolian Beef or Chicken" price={17.99} spicy={true}>
+                    <Item itemId="H19" name="Mongolian Beef or Chicken" price={18.99} spicy={true}>
                     </Item>
                     <hr></hr>
                     <Item itemId="H20" name="Hunan Double Delight" price={19.99} spicy={true}>
@@ -190,6 +232,9 @@ function Accordion({ children }: Props) {
                     </Item>
                 </CategoryDropdown>
                 <CategoryDropdown title="Appetizers">
+                    <Item itemId='0' name="Yum Yum Sauce (4 oz)" price={1.75}>
+                    </Item>
+                    <hr></hr>
                     <Item itemId='1' name="Pork Egg Roll" price={eggRollPrice}>
                     </Item>
                     <hr></hr>
@@ -199,32 +244,32 @@ function Accordion({ children }: Props) {
                     <Item itemId='4' name="Vegetable Egg Roll" price={eggRollPrice}>
                     </Item>
                     <hr></hr>
-                    <Item itemId='5' name="Fried Wonton" price={6.5}>
+                    <Item itemId='5' name="Fried Wonton" price={6.99}>
                         10 pieces per order, pork filling
                     </Item>
                     <hr></hr>
-                    <Item itemId="6" name="Bar-B-Q Spare Ribs" price={18.25} smallPrice={9.95}>
+                    <Item itemId="6" name="Bar-B-Q Spare Ribs" price={18.45} smallPrice={9.95}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="7" name="Boneless Spare Ribs" price={18.25} smallPrice={9.95}>
+                    <Item itemId="7" name="Boneless Spare Ribs" price={18.45} smallPrice={9.95}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="9" name="Fried or Steamed Dumplings" price={9.25}>
+                    <Item itemId="9" name="Fried or Steamed Dumplings" price={9.75}>
                         8 pieces per order
                     </Item>
                     <hr></hr>
-                    <Item itemId="10" name="Teriyaki Chicken on Stick" price={9.25}>
+                    <Item itemId="10" name="Teriyaki Chicken on Stick" price={9.75}>
                         4 pieces per order
                     </Item>
                     <hr></hr>
-                    <Item itemId="11" name="Crab Rangoon" price={8.75}>
+                    <Item itemId="11" name="Crab Rangoon" price={8.99}>
                         10 pieces per order
                     </Item>
                     <hr></hr>
-                    <Item itemId="12" name="French Fries" price={5.25} displaySizes={true}>
+                    <Item itemId="12" name="French Fries" price={5.75} displaySizes={true}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="13" name="Fried Donuts" price={5.25} displaySizes={true}>
+                    <Item itemId="13" name="Fried Donuts" price={5.75} displaySizes={true}>
                         10 pieces per order
                     </Item>
                 </CategoryDropdown>
@@ -246,60 +291,60 @@ function Accordion({ children }: Props) {
                     <Item itemId="18" name="Hot & Sour Soup" price={largeSoup} smallPrice={smallSoup} spicy={true}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="19" name="Bean Curd w. Veg Soup" price={8.55}>
+                    <Item itemId="19" name="Bean Curd w. Veg Soup" price={8.99}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="20" name="Pork or Chicken Yat Gaw Mein" price={8.55}>
+                    <Item itemId="20" name="Pork or Chicken Yat Gaw Mein" price={8.99}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="21" name="Shrimp or Beef Yat Gaw Mein" price={8.55}>
+                    <Item itemId="21" name="Shrimp or Beef Yat Gaw Mein" price={8.99}>
                     </Item>
                 </CategoryDropdown>
                 <CategoryDropdown title="Fried Rice">
-                    <Item itemId="22" name="Plain Fried Rice" price={8.95} smallPrice={5.55}>
+                    <Item itemId="22" name="Plain Fried Rice" price={9.25} smallPrice={5.99}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="23" name="Vegetable Fried Rice" price={11.25} smallPrice={6.25}>
+                    <Item itemId="23" name="Vegetable Fried Rice" price={11.95} smallPrice={6.99}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="24" name="Roast Pork Fried Rice" price={12.25} smallPrice={7.55}>
+                    <Item itemId="24" name="Roast Pork Fried Rice" price={12.95} smallPrice={7.99}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="25" name="Chicken Fried Rice" price={12.25} smallPrice={7.55}>
+                    <Item itemId="25" name="Chicken Fried Rice" price={12.95} smallPrice={7.99}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="26" name="Beef Fried Rice" price={12.25} smallPrice={7.55}>
+                    <Item itemId="26" name="Beef Fried Rice" price={12.95} smallPrice={7.99}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="27" name="Shrimp Fried Rice" price={12.25} smallPrice={7.55}>
+                    <Item itemId="27" name="Shrimp Fried Rice" price={12.95} smallPrice={7.99}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="28" name="Crab Meat Fried Rice" price={12.25} smallPrice={7.55}>
+                    <Item itemId="28" name="Crab Meat Fried Rice" price={12.95} smallPrice={7.99}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="29" name="House Special Fried Rice" price={14.25} smallPrice={8.25}>
+                    <Item itemId="29" name="House Special Fried Rice" price={15.25} smallPrice={8.95}>
                         Contains Chicken, Pork, and Shrimp
                     </Item>
                 </CategoryDropdown>
                 <CategoryDropdown title="Lo Mein">
                     Soft Egg Noodles.
                     <hr />
-                    <Item itemId="38" name="Vegetable Lo Mein" price={10.99} smallPrice={6.75}>
+                    <Item itemId="38" name="Vegetable Lo Mein" price={11.99} smallPrice={6.75}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="39" name="Roast Pork Lo Mein" price={13.99} smallPrice={8.55}>
+                    <Item itemId="39" name="Roast Pork Lo Mein" price={14.25} smallPrice={8.75}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="40" name="Chicken Lo Mein" price={13.99} smallPrice={8.55}>
+                    <Item itemId="40" name="Chicken Lo Mein" price={14.25} smallPrice={8.75}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="41" name="Beef Lo Mein" price={13.99} smallPrice={8.55}>
+                    <Item itemId="41" name="Beef Lo Mein" price={14.25} smallPrice={8.75}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="42" name="Shrimp Lo Mein" price={13.99} smallPrice={8.55}>
+                    <Item itemId="42" name="Shrimp Lo Mein" price={14.25} smallPrice={8.75}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="43" name="House Special Lo Mein" price={14.99} smallPrice={8.95}>
+                    <Item itemId="43" name="House Special Lo Mein" price={15.25} smallPrice={8.95}>
                         Contains Chicken, Pork, and Shrimp
                     </Item>
                 </CategoryDropdown>
@@ -321,20 +366,23 @@ function Accordion({ children }: Props) {
                     <Item itemId="49" name="House Special Mei Fun" price={lgMeiFun} smallPrice={smMeiFun}>
                         Contains Chicken, Pork, and Shrimp
                     </Item>
+                    <hr></hr>
+                    <Item itemId="49a" name="Singapore Mei Fun" price={15.75} displaySizes={true} spicy={true}>
+                    </Item>
                 </CategoryDropdown>
                 <CategoryDropdown title="Vegetable">
                     Served with White Rice.
                     <hr></hr>
-                    <Item itemId="120" name="Broccoli w. Garlic Sauce" price={13.25} displaySizes={true} spicy={true}>
+                    <Item itemId="120" name="Broccoli w. Garlic Sauce" price={13.99} displaySizes={true} spicy={true}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="121" name="Sauteed Broccoli" price={13.25} displaySizes={true}>
+                    <Item itemId="121" name="Sauteed Broccoli" price={13.99} displaySizes={true}>
                     </Item>
                     <hr></hr>
                     <Item itemId="122" name="Bean Curd Szechuan Style" price={15.25} displaySizes={true} spicy={true}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="123" name="Vegetable Delight" price={13.25} displaySizes={true}>
+                    <Item itemId="123" name="Vegetable Delight" price={13.99} displaySizes={true}>
                     </Item>
                 </CategoryDropdown>
                 <CategoryDropdown title="Egg Foo Young">
@@ -361,7 +409,7 @@ function Accordion({ children }: Props) {
                 <CategoryDropdown title="Pork">
                     Served with White Rice.
                     <hr></hr>
-                    <Item itemId="61" name="Sweet & Sour Pork" smallPrice={smPorkChicken} price={lgPorkChicken}>
+                    <Item itemId="61" name="Sweet & Sour Pork" price={lgPorkChicken} displaySizes={true}>
                     </Item>
                     <hr></hr>
                     <Item itemId="62" name="Moo Shu Pork" price={19.99} displaySizes={true}>
@@ -392,7 +440,7 @@ function Accordion({ children }: Props) {
                 <CategoryDropdown title="Chicken">
                     Served with White Rice.
                     <hr></hr>
-                    <Item itemId="70" name="Sweet & Sour Chicken" smallPrice={smPorkChicken} price={lgPorkChicken}>
+                    <Item itemId="70" name="Sweet & Sour Chicken" price={lgPorkChicken} displaySizes={true}>
                     </Item>
                     <hr></hr>
                     <Item itemId="71" name="Moo Shu Chicken" price={19.99} displaySizes={true}>
@@ -522,7 +570,7 @@ function Accordion({ children }: Props) {
                     <Item itemId="112" name="Szechuan Shrimp" spicy={true} price={lgBeefShrimp} displaySizes={true}>
                     </Item>
                     <hr></hr>
-                    <Item itemId="113" name="Hot & Spicy Shrimp" price={lgBeefShrimp} displaySizes={true}>
+                    <Item itemId="113" name="Hot & Spicy Shrimp" spicy={true} price={lgBeefShrimp} displaySizes={true}>
                     </Item>
                     <hr></hr>
                     <Item itemId="114" name="Sweet & Sour Shrimp" price={lgBeefShrimp} displaySizes={true}>
@@ -532,106 +580,6 @@ function Accordion({ children }: Props) {
                     </Item>
                     <hr></hr>
                     <Item itemId="119" name="Hunan Shrimp" spicy={true} price={lgBeefShrimp} displaySizes={true}>
-                    </Item>
-                </CategoryDropdown>
-                <CategoryDropdown title="Lunch Special">
-                    Served Tues - Sat, 11:00am - 2:30pm. Comes with Plain Fried Rice, add $1 for Pork Fried Rice.
-                    <hr></hr>
-                    <Item itemId="L1" name="Chicken or Pork Chow Mein" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L2" name="Chicken, Pork, or Beef Mein" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L3" name="Broccoli w. Chicken or Beef" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L4" name="Sweet & Sour Chicken or Pork" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L5" name="Chicken or Pork Egg Foo Young" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L6" name="Chicken or Beef w. Garlic Sauce" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L7" name="Kung Po Chicken" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L8" name="Szechuan Beef or Chicken" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L9" name="Tai Chien Chicken" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L10" name="Pepper Steak w. Onion" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L11" name="Vegetable Delight" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L12" name="Hot & Spicy Chicken or Beef" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L13" name="Hunan Beef or Chicken" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L14" name="Broccoli w. Garlic Sauce" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L15" name="Pork or Beef w. Chinese Veg" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L16" name="Crabmeat Beef w. Mixed Veg" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L17" name="Chicken or Beef w. Mixed Veg" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L18" name="Chicken w. Cashew Nuts" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L19" name="Chicken w. Snow Peas" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L20" name="Moo Goo Gai Pan" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L21" name="Sesame Chicken" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="L22" name="General Tso's Chicken" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S1" name="Shrimp w. Broccoli" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S2" name="Shrimp Lo Mein" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S3" name="Chicken w. Baby Shrimp" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S4" name="Triple Delight" price={lunchPrice}>
-                        Contains Shrimp, Chicken, and Pork
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S5" name="Szechuan Shrimp" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S6" name="Shrimp w. Lobster Sauce" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S7" name="Hot & Spicy Shrimp" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S8" name="Baby Shrimp w. Garlic Sauce" spicy={true} price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S9" name="Crabmeat, Baby Shrimp w. Lobster Sauce" price={lunchPrice}>
-                    </Item>
-                    <hr></hr>
-                    <Item itemId="S10" name="Shrimp w. Mixed Veg" price={lunchPrice}>
                     </Item>
                 </CategoryDropdown>
                 <CategoryDropdown title="Chow Mein">
@@ -657,10 +605,10 @@ function Accordion({ children }: Props) {
                     </Item>
                 </CategoryDropdown>
                 <CategoryDropdown title="Extras">
-                    <Item name="White Rice" smallPrice={3} price={4.95}>
+                    <Item name="White Rice" smallPrice={3.25} price={4.95}>
                     </Item>
                     <hr></hr>
-                    <Item name="Crispy Noodles" price={0.75}>
+                    <Item name="Crispy Noodles" price={1}>
                     </Item>
                     <hr></hr>
                     <Item name="Fortune Cookies (3)" price={0.3}>

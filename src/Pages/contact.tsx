@@ -50,7 +50,7 @@ function Contact() {
                             <h5 className="mb-3">Hours</h5>
                             <ul className="list-unstyled mb-2">
                                 <li>Tues – Thurs: 11:00am – 9:30pm</li>
-                                <li>Fri – Sat: 11:00am – 10:30pm</li>
+                                <li>Fri – Sat: 11:00am – 10:00pm</li>
                                 <li>Sun: 12:00pm – 9:30pm</li>
                                 <li>Mon: Closed</li>
                             </ul>
