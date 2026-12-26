@@ -269,7 +269,7 @@ export const menu: MenuCategory[] = [
     },
     {
         title: "Chow Mein",
-        note: "Not noodles: vegetables like napa & onion in sauce, with Fried Crispy Noodles on the side. Served with White Rice.",
+        note: "Not noodles. Napa & onion in sauce, served with Crispy Noodles & White Rice. For noodles, see Lo Mein or Mei Fun.",
         items: [
             { id: "31", name: "Vegetable Chow Mein", price: chowMein, largeOnly: true },
             { id: "32", name: "Roast Pork Chow Mein", price: chowMein, largeOnly: true },
