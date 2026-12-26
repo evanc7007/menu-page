@@ -1,56 +1,30 @@
 import "./Item.css";
 import Pepper from "../spicy.png";
+import type { MenuItem } from "../menuData";
 
-interface Props {
-    children?: string;
-    itemId?: string;
-    name: string;
-    price: number;
-    smallPrice?: number;
-    displaySizes?: boolean;
-    spicy?: boolean;
-}
-
-function Item({
-    itemId,
-    name,
-    price,
-    smallPrice,
-    displaySizes = false,
-    children,
-    spicy = false,
-}: Props) {
+function Item({ id, name, price, smallPrice, largeOnly, spicy, desc }: MenuItem) {
     return (
-        <div className={`item ${spicy && "spicyItem"}`}>
+        <li className={spicy ? "item spicyItem" : "item"}>
             <div className="item-top">
-                <strong>
-                    {itemId ? `${itemId}. ${name}` : name}
-                    {spicy && (
-                        <img className="pepper" src={Pepper} alt="Pepper" />
-                    )}
-                </strong>
-                <div className="dots"></div>
-                <strong className="price">
-                    {smallPrice ? (
-                        <>
-                            <span className="price-sm">
-                                (Sm.) ${smallPrice.toFixed(2)}
-                            </span>
-                            <span className="price-lg">
-                                (Lg.) ${price.toFixed(2)}
-                            </span>
-                        </>
-                    ) : displaySizes ? (
-                        <span className="price-lg">
-                            (Lg.) ${price.toFixed(2)}
+                <span className="item-name">
+                    {id ? `${id}. ${name}` : name}
+                    {spicy && <img className="pepper" src={Pepper} alt="Spicy" />}
+                </span>
+                <span className="dots"></span>
+                <span className="price">
+                    {smallPrice && (
+                        <span className="price-sm">
+                            (Sm.) ${smallPrice.toFixed(2)}
                         </span>
-                    ) : (
-                        `$${price.toFixed(2)}`
                     )}
-                </strong>
+                    <span>
+                        {(smallPrice || largeOnly) && "(Lg.) "}$
+                        {price.toFixed(2)}
+                    </span>
+                </span>
             </div>
-            <div className="desc">{children}</div>
-        </div>
+            {desc && <div className="desc">{desc}</div>}
+        </li>
     );
 }
 
