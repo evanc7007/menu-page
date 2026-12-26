@@ -269,7 +269,7 @@ export const menu: MenuCategory[] = [
     },
     {
         title: "Chow Mein",
-        note: "Served with White Rice.",
+        note: "Not noodles. Served with White Rice & Crispy Noodles on the side. For noodles, see Lo Mein or Mei Fun.",
         items: [
             { id: "31", name: "Vegetable Chow Mein", price: chowMein, largeOnly: true },
             { id: "32", name: "Roast Pork Chow Mein", price: chowMein, largeOnly: true },
