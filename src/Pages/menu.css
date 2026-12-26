@@ -1,20 +1,58 @@
 .bottomgap{
     height: 10vh;
 }
-.topgap{
-    height: 4vh;
-}
-#legend{
-    text-align: left;
-    font-size: medium;
-}
-.legendBox{
-    display: flex;
-    margin-left: 1vw;
-}
 .menu-content{
-    max-width: 90vw;
+    max-width: min(90vw, 1320px);
     margin: auto;
+}
+.menuTitle{
+    margin: 3vh 0 1.5vh;
+}
+.menuNotes{
+    margin-bottom: 2vh;
+    text-align: center;
+}
+.menuSection{
+    padding-bottom: 28px;
+    scroll-margin-top: 126px; /* clears the navbar and category strip */
+}
+.menuSection h2{
+    margin: 0;
+    padding: 10px 14px;
+    background-color: orange;
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+.menuSection:first-child{
+    margin-top: 16px;
+}
+.menuSection ul{
+    margin: 0;
+    padding: 6px 0 0;
+    list-style: none;
+}
+.sectionNote{
+    padding-top: 10px;
+}
+@media (min-width: 992px){
+    .menuLayout{
+        display: grid;
+        grid-template-columns: max-content minmax(0, 1fr);
+        gap: 40px;
+        align-items: start;
+    }
+    .menuSection{
+        scroll-margin-top: 80px;
+    }
+    .menuSection:first-child{
+        margin-top: 0;
+    }
+}
+@media (min-width: 1200px){
+    .menuSection ul{
+        columns: 2;
+        column-gap: 48px;
+    }
 }
 .printedMenuTitle{
     text-align: center;
